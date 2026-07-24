@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unity macOS Build Verify"
+  short_description: "Build and verify native Unity macOS apps"
+  default_prompt: "Use $unity-macos-build-verify to create development and release macOS builds, exercise runtime checks, and verify the final app."
+  brand_color: "#9A3412"

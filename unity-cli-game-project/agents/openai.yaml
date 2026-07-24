@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unity CLI Game Project"
+  short_description: "Bootstrap and automate Unity game projects"
+  default_prompt: "Use $unity-cli-game-project to bootstrap, automate, test, and build a Unity game with the standalone Unity CLI."
+  brand_color: "#4F46E5"

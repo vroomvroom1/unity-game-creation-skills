@@ -1,0 +1,5 @@
+interface:
+  display_name: "Unity Asset Store Import"
+  short_description: "Import Unity Store assets safely and crisply"
+  default_prompt: "Use $unity-asset-store-import to acquire, import, configure, and verify a Unity Asset Store package."
+  brand_color: "#0F766E"
